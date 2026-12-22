@@ -892,6 +892,31 @@ footer .btn.btn-secondary:hover {
   }
 }
 
+/* Alvos de toque de pelo menos 44px e legendas legíveis (ui-ux-pro-max: touch-target-size, readable-font-size) */
+.text-link,
+button.bare,
+footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+}
+summary {
+  padding-block: 0.85rem;
+  min-height: 44px;
+}
+@media (max-width: 700px) {
+  nav a {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+}
+.photo figcaption,
+figcaption {
+  font-size: 0.8125rem;
+}
+
 /* Skay Pet — céu: cobalto e nuvem, Lexend, nuvens e faixa de céu. */
 :root { --primary: #1f4fd8; --dark: #0f2a73; --background: #f3f7ff; --ink: #0f2a73; --surface: #dbe7ff; --muted: #435a94; --button-text: #fff; --nuvem: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 60'%3E%3Cpath fill='%23fff' d='M30 56a22 22 0 0 1-2-44 30 30 0 0 1 57-4 24 24 0 0 1 10 48z'/%3E%3C/svg%3E"); }
 .bright { --button-radius: 14px; --image-radius: 32px; --card-radius: 28px; --icon-radius: 50%; --footer-bg: #0b1f58; --card-bg: #fff; }
