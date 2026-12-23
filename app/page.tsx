@@ -28,6 +28,13 @@ export default function Home() {
       </section>
       <section className="bright-question section">
         <div className="wrap">
+          <p className="eyebrow">Dia de banho, dia de alegria</p>
+          <h2>Seu próximo horário começa com uma conversa.</h2>
+          <p>Conte o que seu pet precisa e confirme com a equipe a melhor opção de cuidado.</p>
+        </div>
+      </section>
+      <section className="bright-question section">
+        <div className="wrap">
           <Heading
             title="O que vamos cuidar hoje?"
             description="Escolha uma opção de banho ou tosa."
